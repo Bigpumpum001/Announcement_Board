@@ -22,7 +22,7 @@ A lightweight internal tool for managing announcements.
 ```bash
 git clone https://github.com/Bigpumpum001/Announcement_Board
 cd Announcement_Board
-cp .env.example .env
+copy .env.example .env
 docker compose up -d --build
 ```
 
@@ -159,6 +159,7 @@ Required fields:
 
 ```bash
 cd backend
+npm install --save-dev @types/jest
 npm test       
 ```
 
