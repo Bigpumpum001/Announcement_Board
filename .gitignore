@@ -1,0 +1,26 @@
+# --- Root level ignore ---
+
+# Ignore node_modules ของทุกโฟลเดอร์
+**/node_modules/
+
+# Ignore ไฟล์ Build ของทั้ง Backend และ Frontend
+**/dist/
+**/.next/
+**/out/
+
+# Ignore ไฟล์ Environment (เพื่อความปลอดภัย)
+.env
+.env.local
+**/.env
+
+# IDE Settings
+.vscode/
+.idea/
+*.swp
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Docker logs
+*.log
