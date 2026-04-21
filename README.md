@@ -200,6 +200,7 @@ Announcement_Board/
 │   │   ├── announcements/
 │   │   │   ├── announcements.controller.ts
 │   │   │   ├── announcements.controller.spec.ts
+│   │   │   ├── announcements.module.ts
 │   │   │   ├── announcements.service.ts
 │   │   │   ├── announcements.service.spec.ts
 │   │   │   ├── dto/                        # create + update DTOs
